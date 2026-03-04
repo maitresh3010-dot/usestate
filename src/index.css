@@ -1,0 +1,31 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body,html{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(150, 150, 126);
+}
+
+button{
+  padding: 20px 10px;
+  margin: 20px;
+  font-size: 20px;
+  border: solid 1px blanchedalmond;
+  border-radius: 6px;
+}
+h1{
+  
+  font-size: 40px;
+  color: white;
+  padding: 40px ;
+  margin: 40px;
+  margin-right: 50px;
+  width: fit-content;
+  background-color: rgb(150, 150, 126);
+  border: solid 1px blanchedalmond;
+  border-radius: 8px;
+}
